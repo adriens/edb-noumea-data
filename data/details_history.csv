@@ -1297,7 +1297,7 @@ PLAGE DE L'ANSE VATA,"P18055, Face Communauté du Pacifique",2026-11-26,07:21,10
 PLAGE DE L'ANSE VATA,"P18056, Face Nouvata Park hotel",2026-11-26,07:24,20.0,10.0,P18056,Face Nouvata Park hotel
 PLAGE DE LA POINTE MAGNIN,"P18058, Face piscine Royal Tera Hotel",2026-11-26,07:27,10.0,10.0,P18058,Face piscine Royal Tera Hotel
 PLAGE DE LA POINTE MAGNIN,"P18057, Face escalier d'accès",2026-11-26,07:31,10.0,10.0,P18057,Face escalier d'accès
-PLAGE DE LA PROMENADE PIERRE VERNIER,"P18059, anse des Hobie Cats (milieu)",2026-11-26,07:38,10.0,10.0,P18059,anse des Hobie Cats (milieu)
+PLAGE DE LA POINTE MAGNIN,"P18059, anse des Hobie Cats (milieu)",2026-11-26,07:38,10.0,10.0,P18059,anse des Hobie Cats (milieu)
 PLAGE DU KUENDU BEACH,"P18048, Face entrée du Kuendu Beach",2026-11-26,08:05,63.0,10.0,P18048,Face entrée du Kuendu Beach
 PLAGE DE LA BAIE DES CITRONS,"P18050, Face allée centrale Mirage plaza",2026-11-30,06:50,20.0,31.0,P18050,Face allée centrale Mirage plaza
 PLAGE DE LA BAIE DES CITRONS,"P18141, Face la Guinche",2026-11-30,06:55,10.0,10.0,P18141,Face la Guinche
@@ -1307,6 +1307,18 @@ PLAGE DE L'ANSE VATA,"P18055, Face Communauté du Pacifique",2026-11-30,07:15,52
 PLAGE DE L'ANSE VATA,"P18056, Face Nouvata Park hotel",2026-11-30,07:20,10.0,10.0,P18056,Face Nouvata Park hotel
 PLAGE DE LA POINTE MAGNIN,"P18058, Face piscine Royal Tera Hotel",2026-11-30,07:35,10.0,10.0,P18058,Face piscine Royal Tera Hotel
 PLAGE DE LA POINTE MAGNIN,"P18057, Face escalier d'accès",2026-11-30,07:40,10.0,10.0,P18057,Face escalier d'accès
-PLAGE DE MAGENTA,"P18031, Face douche Lions Club",2026-11-30,08:05,52.0,10.0,P18031,Face douche Lions Club
-PLAGE DE MAGENTA,"P18032, Face bout de piste aérodrome",2026-11-30,08:10,74.0,52.0,P18032,Face bout de piste aérodrome
-PLAGE DE MAGENTA,"P18043, Face Les Hélices",2026-11-30,08:15,30.0,20.0,P18043,Face Les Hélices
+PLAGE DE LA PROMENADE PIERRE VERNIER,"P18031, face douche du Lions Club",2026-11-30,08:05,52.0,10.0,P18031,face douche du Lions Club
+PLAGE DE MAGENTA,"P18032, face bout de piste aérodrome",2026-11-30,08:10,74.0,52.0,P18032,face bout de piste aérodrome
+PLAGE DE MAGENTA,"P18043, face les Hélices",2026-11-30,08:15,30.0,20.0,P18043,face les Hélices
+PLAGE DU KUENDU BEACH,"P18048, face entrée du Kuendu Beach",2026-12-03,07:10,20.0,10.0,P18048,face entrée du Kuendu Beach
+PLAGE DE LA BAIE DES CITRONS,"P18050, face allée centrale Mirage Plaza",2026-12-03,07:44,31.0,10.0,P18050,face allée centrale Mirage Plaza
+PLAGE DE LA BAIE DES CITRONS,"P18141, face La Guinche",2026-12-03,07:47,74.0,20.0,P18141,face La Guinche
+PLAGE DE LA BAIE DES CITRONS,"P18053, face Fun Beach (milieu de plage)",2026-12-03,07:51,10.0,10.0,P18053,face Fun Beach (milieu de plage)
+PLAGE DE L'ANSE VATA,"P18054, face Burger King",2026-12-03,07:55,10.0,31.0,P18054,face Burger King
+PLAGE DE L'ANSE VATA,"P18055, face Communauté du Pacifique",2026-12-03,07:59,52.0,10.0,P18055,face Communauté du Pacifique
+PLAGE DE L'ANSE VATA,"P18056, face Nouvata Park Hotel",2026-12-03,08:05,10.0,31.0,P18056,face Nouvata Park Hotel
+PLAGE DE LA POINTE MAGNIN,"P18058, face piscine Hotel Château Royal",2026-12-03,08:15,10.0,10.0,P18058,face piscine Hotel Château Royal
+PLAGE DE LA POINTE MAGNIN,"P18057, face escalier d'accès plage",2026-12-03,08:18,10.0,10.0,P18057,face escalier d'accès plage
+PLAGE DE LA PROMENADE PIERRE VERNIER,"P18061, anse de l'école de voile (milieu)",2026-12-03,08:31,10.0,10.0,P18061,anse de l'école de voile (milieu)
+PLAGE DE LA PROMENADE PIERRE VERNIER,"P18060, anse de la pointe (milieu)",2029-11-19,07:38,10.0,10.0,P18060,anse de la pointe (milieu)
+PLAGE DE LA PROMENADE PIERRE VERNIER,"P18060, anse de la pointe (milieu)",2029-11-19,08:13,10.0,10.0,P18060,anse de la pointe (milieu)
